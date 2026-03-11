@@ -1,6 +1,6 @@
 /*!
  * Size Chart Widget v1.0.0
- * Build Date: 11.03.2026 20:02:50
+ * Build Date: 11.03.2026 20:40:21
  * (c) 2026 Yuddy
  */
 var SizeChart = (function (exports) {
@@ -392,9 +392,9 @@ var SizeChart = (function (exports) {
             // Kadın ile aynı yapı: tek base formül + beden tipi çarpımsal ayarları (body_type_adjustments).
             // Formül: base = (height_coef * height) + (weight_coef * weight) + intercept
             // Referans (Dikdörtgen): 180,80 → 104,100,102; 175,72 → 100,92,98; 172,70 → 96,88,94
-            chest: { height_coef: 0.10, weight_coef: 0.4375, intercept: 49 }, // 51→49: göğüs hafif düşük
-            waist: { height_coef: 0.10, weight_coef: 0.9375, intercept: 3 }, // 5→3: bel hafif düşük
-            hip: { height_coef: 0.10, weight_coef: 0.4375, intercept: 47 }, // 49→47: kalça hafif düşük
+            chest: { height_coef: 0.10, weight_coef: 0.4375, intercept: 48 }, // -1 cm
+            waist: { height_coef: 0.10, weight_coef: 0.9375, intercept: 0 }, // 0 cm
+            hip: { height_coef: 0.10, weight_coef: 0.4375, intercept: 46 }, // -1 cm
             // Length measurements (boy bazlı) - Gerçekçi oranlar
             neck_to_height: 0.19, // Boyun çevresi / Boy (175cm → ~33cm)
             shoulder_to_chest: 0.32, // Omuz genişliği / Göğüs çevresi (97cm → ~31cm genişlik)
@@ -434,7 +434,7 @@ var SizeChart = (function (exports) {
                 'triangle': {
                     chest: -0.05,
                     waist: 0.08,
-                    hip: 0.10,
+                    hip: 0.07,
                     bicep: -0.08,
                     thigh: 0.06,
                     calf: 0.03
